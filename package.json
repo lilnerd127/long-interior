@@ -1,0 +1,15 @@
+{
+  "name": "long-interior",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test test/*.test.mjs",
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "iwer": "^2.10.0",
+    "three": "^0.188.0"
+  }
+}
